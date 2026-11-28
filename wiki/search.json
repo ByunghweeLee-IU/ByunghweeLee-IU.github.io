@@ -20,7 +20,7 @@
     "path": "index",
     "url": "/index/",
     "content": "<div class=\"home-hero\">\n  <div class=\"home-hero-copy\">\n    <p><strong>Byunghwee Lee (\uc774\ubcd1\ud718)</strong> <span class=\"name-pronunciation\">(byung-hwee) <button class=\"pronunciation-play\" type=\"button\" aria-label=\"Play name pronunciation\" aria-controls=\"name-pronunciation-audio\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M11 5 6 9H3v6h3l5 4V5Zm4 3a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap",
-    "published": "2026-11-28T19:40:28.663935+00:00",
+    "published": "2026-11-28T19:42:20.412159+00:00",
     "tags": []
   },
   {
@@ -69,14 +69,6 @@
     "url": "/talks/",
     "content": "## Invited Talks and Seminars\n\n### 2026\n\n- (Invited talk, Upcoming) *Art Through the Lens of Data Science: From Big Data to Human-AI Mixed Society* (with Jin Kim, Taekho You, and Jinhyuk Yun). Cultural Data Analytics Open Lab Seminar, Tallinn University, November 30, 2026.\n- (Invited talk) *The geometry of persuasion: Social judgment theory in a belief embedding space*. University of Seoul, South Korea, July 30, 2026. \n- (Invited talk) *The geometry of persuasion: Social judgment theory in a bel",
     "published": "2026-11-25T04:14:01.742578+00:00",
-    "tags": []
-  },
-  {
-    "title": "All news",
-    "path": "notes/News-list",
-    "url": "/wiki/notes/News-list/",
-    "content": "## \ud83d\udcf0 News\n * `2026-07-24`: \ud83c\udfa8New art paper [*Context-aware multimodal AI navigates hidden pathways in five centuries of art evolution*](https://www.pnas.org/doi/10.1073/pnas.2517969123) published in [_PNAS_](https://www.pnas.org/doi/10.1073/pnas.2517969123)!: \n * `2026-07-22`: I gave a seminar at the Department of physics, Pusan National University on our recent research on belief embedding and persuasion. \n * `2026-06-03`: I presented our poster *\"The geometry of persuasion: Social judgment theo",
-    "published": "2026-03-17T00:00:00+00:00",
     "tags": []
   },
   {

@@ -72,6 +72,14 @@
     "tags": []
   },
   {
+    "title": "All news",
+    "path": "notes/News-list",
+    "url": "/wiki/notes/News-list/",
+    "content": "## \ud83d\udcf0 News\n * `2026-07-24`: \ud83c\udfa8New art paper [*Context-aware multimodal AI navigates hidden pathways in five centuries of art evolution*](https://www.pnas.org/doi/10.1073/pnas.2517969123) published in [_PNAS_](https://www.pnas.org/doi/10.1073/pnas.2517969123)!: \n * `2026-07-22`: I gave a seminar at the Department of physics, Pusan National University on our recent research on belief embedding and persuasion. \n * `2026-06-03`: I presented our poster *\"The geometry of persuasion: Social judgment theo",
+    "published": "2026-03-17T00:00:00+00:00",
+    "tags": []
+  },
+  {
     "title": "[All-about-embedding 1] Embedding Basics \u2014 Word2Vec, SGNS, and Gravity",
     "path": "notes/all-about-embedding/01_word2vec_en",
     "url": "/wiki/notes/all-about-embedding/01_word2vec_en/",
